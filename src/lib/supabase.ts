@@ -1,6 +1,6 @@
 import { createClient, type SupabaseClient } from "@supabase/supabase-js";
 
-export const MEDIA_BUCKET = "media";
+export const MEDIA_BUCKET = "blog-posts";
 
 export function isSupabaseConfigured(): boolean {
   return Boolean(
